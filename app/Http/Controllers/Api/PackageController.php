@@ -14,9 +14,16 @@ class PackageController extends Controller
             ->select([
                 'id',
                 'name',
+                'name_bn',
                 'price',
                 'minutes',
+                'bonus_minutes',
                 'validity_days',
+                'description',
+                'description_bn',
+                'badge',
+                'badge_bn',
+                'is_highlighted',
             ])
             ->orderBy('price')
             ->orderBy('id')

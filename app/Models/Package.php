@@ -11,9 +11,16 @@ class Package extends Model
 
     protected $fillable = [
         'name',
+        'name_bn',
         'price',
         'minutes',
+        'bonus_minutes',
         'validity_days',
+        'description',
+        'description_bn',
+        'badge',
+        'badge_bn',
+        'is_highlighted',
     ];
 
     protected function casts(): array
@@ -21,7 +28,9 @@ class Package extends Model
         return [
             'price' => 'decimal:2',
             'minutes' => 'integer',
+            'bonus_minutes' => 'integer',
             'validity_days' => 'integer',
+            'is_highlighted' => 'boolean',
         ];
     }
 }

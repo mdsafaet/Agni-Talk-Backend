@@ -5,12 +5,17 @@ namespace App\Filament\Resources\Packages;
 use App\Filament\Resources\Packages\Pages\ManagePackages;
 use App\Models\Package;
 use BackedEnum;
+use Closure;
 use Filament\Actions\DeleteAction;
 use Filament\Actions\EditAction;
+use Filament\Forms\Components\Textarea;
 use Filament\Forms\Components\TextInput;
+use Filament\Forms\Components\Toggle;
 use Filament\Notifications\Notification;
 use Filament\Resources\Resource;
+use Filament\Schemas\Components\Utilities\Get;
 use Filament\Schemas\Schema;
+use Filament\Tables\Columns\IconColumn;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Table;
 use UnitEnum;
@@ -36,15 +41,19 @@ class PackageResource extends Resource
         return $schema
             ->components([
                 TextInput::make('name')
-                    ->label('Package name')
-                    ->placeholder('Talk100')
+                    ->label('Package name — English')
+                    ->placeholder('Talk 500 Pack')
                     ->required()
+                    ->maxLength(255),
+
+                TextInput::make('name_bn')
+                    ->label('Package name — বাংলা')
+                    ->placeholder('টক ৫০০ প্যাক')
                     ->maxLength(255),
 
                 TextInput::make('price')
                     ->label('Price')
                     ->prefix('৳')
-                    ->placeholder('49.00')
                     ->numeric()
                     ->minValue(0)
                     ->maxValue(99999999.99)
@@ -52,20 +61,8 @@ class PackageResource extends Resource
                     ->rules(['decimal:0,2'])
                     ->required(),
 
-                TextInput::make('minutes')
-                    ->label('Minutes')
-                    ->placeholder('100')
-                    ->numeric()
-                    ->minValue(1)
-                    ->maxValue(1000000)
-                    ->step(1)
-                    ->rules(['integer'])
-                    ->suffix('minutes')
-                    ->required(),
-
                 TextInput::make('validity_days')
                     ->label('Validity')
-                    ->placeholder('7')
                     ->numeric()
                     ->minValue(1)
                     ->maxValue(3650)
@@ -73,6 +70,80 @@ class PackageResource extends Resource
                     ->rules(['integer'])
                     ->suffix('days')
                     ->required(),
+
+                TextInput::make('minutes')
+                    ->label('Total minutes including bonus')
+                    ->helperText(
+                        'For 500 + 50 bonus minutes, enter 550.'
+                    )
+                    ->numeric()
+                    ->minValue(1)
+                    ->maxValue(1000000)
+                    ->step(1)
+                    ->rules(['integer'])
+                    ->required(),
+
+                TextInput::make('bonus_minutes')
+                    ->label('Bonus minutes')
+                    ->helperText(
+                        'Already included in total minutes. Enter 0 for no bonus.'
+                    )
+                    ->numeric()
+                    ->default(0)
+                    ->minValue(0)
+                    ->maxValue(1000000)
+                    ->step(1)
+                    ->required()
+                    ->rules([
+                        'integer',
+
+                        fn (Get $get): Closure =>
+                            function (
+                                string $attribute,
+                                mixed $value,
+                                Closure $fail
+                            ) use ($get): void {
+                                $total = $get('minutes');
+
+                                if (
+                                    is_numeric($value)
+                                    && is_numeric($total)
+                                    && (float) $value > (float) $total
+                                ) {
+                                    $fail(
+                                        'Bonus minutes cannot exceed total minutes.'
+                                    );
+                                }
+                            },
+                    ]),
+
+                Textarea::make('description')
+                    ->label('Description — English')
+                    ->rows(3)
+                    ->maxLength(2000)
+                    ->required()
+                    ->columnSpanFull(),
+
+                Textarea::make('description_bn')
+                    ->label('Description — বাংলা')
+                    ->rows(3)
+                    ->maxLength(2000)
+                    ->columnSpanFull(),
+
+                TextInput::make('badge')
+                    ->label('Badge — English')
+                    ->placeholder('Best Value')
+                    ->helperText('Leave empty to hide the badge.')
+                    ->maxLength(100),
+
+                TextInput::make('badge_bn')
+                    ->label('Badge — বাংলা')
+                    ->placeholder('সেরা মূল্য')
+                    ->maxLength(100),
+
+                Toggle::make('is_highlighted')
+                    ->label('Highlight this package')
+                    ->default(false),
             ])
             ->columns(2);
     }
@@ -87,12 +158,16 @@ class PackageResource extends Resource
                     ->sortable(),
 
                 TextColumn::make('price')
-                    ->label('Price')
                     ->money('BDT')
                     ->sortable(),
 
                 TextColumn::make('minutes')
-                    ->label('Minutes')
+                    ->label('Total minutes')
+                    ->numeric()
+                    ->sortable(),
+
+                TextColumn::make('bonus_minutes')
+                    ->label('Bonus')
                     ->numeric()
                     ->sortable(),
 
@@ -101,8 +176,16 @@ class PackageResource extends Resource
                     ->suffix(' days')
                     ->sortable(),
 
-                TextColumn::make('created_at')
-                    ->label('Created')
+                TextColumn::make('badge')
+                    ->label('Badge')
+                    ->placeholder('—'),
+
+                IconColumn::make('is_highlighted')
+                    ->label('Highlighted')
+                    ->boolean(),
+
+                TextColumn::make('updated_at')
+                    ->label('Updated')
                     ->dateTime('d M Y, h:i A')
                     ->sortable()
                     ->toggleable(isToggledHiddenByDefault: true),
@@ -122,14 +205,10 @@ class PackageResource extends Resource
                 DeleteAction::make()
                     ->requiresConfirmation()
                     ->modalHeading('Delete package')
-                    ->modalDescription(
-                        'Are you sure you want to delete this package? This cannot be undone.'
-                    )
                     ->successNotification(
                         Notification::make()
                             ->success()
                             ->title('Package deleted')
-                            ->body('The package has been removed.')
                             ->duration(4000)
                     ),
             ])
