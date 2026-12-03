@@ -37,6 +37,14 @@ class CallingRateResource extends Resource
     {
         return $schema
             ->components([
+                TextInput::make('pulse')
+                    ->label('Pulse (seconds)')
+                    ->placeholder('15/15')
+                    ->helperText('Use the exact tariff value, e.g. 15/15, 60/1 or 60/60.')
+                    ->maxLength(20)
+                    ->regex('/^[1-9][0-9]{0,5}\/[1-9][0-9]{0,5}$/')
+                    ->required(),
+
                 TextInput::make('country')
                     ->label('Country')
                     ->placeholder('Bangladesh')
@@ -86,6 +94,7 @@ class CallingRateResource extends Resource
     {
         return $table
             ->columns([
+                TextColumn::make('pulse')->label('Pulse (sec)'),
                 TextColumn::make('country')
                     ->label('Country')
                     ->searchable()

@@ -13,6 +13,7 @@ class CallingRate extends Model
         'country',
         'prefix',
         'rate_per_minute',
+        'pulse',
     ];
 
     protected function casts(): array

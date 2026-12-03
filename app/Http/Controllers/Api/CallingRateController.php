@@ -16,6 +16,7 @@ class CallingRateController extends Controller
                 'country',
                 'prefix',
                 'rate_per_minute',
+                'pulse',
             ])
             ->orderBy('country')
             ->orderBy('id')

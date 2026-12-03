@@ -1,0 +1,1376 @@
+[
+  {
+    "country": "Afghanistan",
+    "prefix": "+93",
+    "rate_per_minute": "34.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Alaska",
+    "prefix": "+1",
+    "rate_per_minute": "30.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Albania",
+    "prefix": "+355",
+    "rate_per_minute": "39.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Algeria",
+    "prefix": "+213",
+    "rate_per_minute": "24.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "American Samoa",
+    "prefix": "+1684",
+    "rate_per_minute": "16.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Andorra",
+    "prefix": "+376",
+    "rate_per_minute": "27.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Angola",
+    "prefix": "+244",
+    "rate_per_minute": "27.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Anguilla",
+    "prefix": "+1",
+    "rate_per_minute": "30.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Antigua and Barbuda",
+    "prefix": "+1",
+    "rate_per_minute": "20.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Argentina",
+    "prefix": "+54",
+    "rate_per_minute": "14.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Armenia",
+    "prefix": "+374",
+    "rate_per_minute": "26.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Aruba",
+    "prefix": "+297",
+    "rate_per_minute": "28.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Ascension",
+    "prefix": "+247",
+    "rate_per_minute": "83.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Australia",
+    "prefix": "+61",
+    "rate_per_minute": "20.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Austria",
+    "prefix": "+43",
+    "rate_per_minute": "24.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Azerbaijan",
+    "prefix": "+994",
+    "rate_per_minute": "32.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Bahamas",
+    "prefix": "+1",
+    "rate_per_minute": "8.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Bahrain",
+    "prefix": "+973",
+    "rate_per_minute": "16.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Barbados",
+    "prefix": "+1",
+    "rate_per_minute": "30.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Belize",
+    "prefix": "+501",
+    "rate_per_minute": "30.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Belarus",
+    "prefix": "+375",
+    "rate_per_minute": "45.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Belgium",
+    "prefix": "+32",
+    "rate_per_minute": "28.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Benin",
+    "prefix": "+229",
+    "rate_per_minute": "36.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Bermuda",
+    "prefix": "+1",
+    "rate_per_minute": "11.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Bhutan",
+    "prefix": "+975",
+    "rate_per_minute": "12.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Bolivia",
+    "prefix": "+591",
+    "rate_per_minute": "22.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Bosnia and Herzegovina",
+    "prefix": "+387",
+    "rate_per_minute": "36.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Botswana",
+    "prefix": "+267",
+    "rate_per_minute": "29.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Brazil",
+    "prefix": "+55",
+    "rate_per_minute": "12.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "British Virgin Islands",
+    "prefix": "+1284",
+    "rate_per_minute": "30.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Brunei Darussalam",
+    "prefix": "+673",
+    "rate_per_minute": "16.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Bulgaria",
+    "prefix": "+359",
+    "rate_per_minute": "38.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Burkina Faso",
+    "prefix": "+226",
+    "rate_per_minute": "33.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Burundi",
+    "prefix": "+257",
+    "rate_per_minute": "26.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Cambodia",
+    "prefix": "+855",
+    "rate_per_minute": "10.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Cameroon",
+    "prefix": "+237",
+    "rate_per_minute": "40.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Canada",
+    "prefix": "+1",
+    "rate_per_minute": "9.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Cape Verde",
+    "prefix": "+238",
+    "rate_per_minute": "34.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Cayman Islands",
+    "prefix": "+1",
+    "rate_per_minute": "24.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Central African Republic",
+    "prefix": "+236",
+    "rate_per_minute": "72.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Chad",
+    "prefix": "+235",
+    "rate_per_minute": "24.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Chile",
+    "prefix": "+56",
+    "rate_per_minute": "23.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "China",
+    "prefix": "+86",
+    "rate_per_minute": "16.00",
+    "pulse": "60/1"
+  },
+  {
+    "country": "Colombia",
+    "prefix": "+57",
+    "rate_per_minute": "8.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Comoros",
+    "prefix": "+269",
+    "rate_per_minute": "62.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Congo",
+    "prefix": "+243",
+    "rate_per_minute": "41.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Cook Islands",
+    "prefix": "+682",
+    "rate_per_minute": "82.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Costa Rica",
+    "prefix": "+506",
+    "rate_per_minute": "8.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Cote d'Ivoire",
+    "prefix": "+225",
+    "rate_per_minute": "30.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Croatia",
+    "prefix": "+385",
+    "rate_per_minute": "24.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Cuba",
+    "prefix": "+53",
+    "rate_per_minute": "105.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Cyprus",
+    "prefix": "+357",
+    "rate_per_minute": "18.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Czech Republic",
+    "prefix": "+420",
+    "rate_per_minute": "12.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Denmark",
+    "prefix": "+45",
+    "rate_per_minute": "40.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Diego Garcia",
+    "prefix": "+246",
+    "rate_per_minute": "38.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Djibouti",
+    "prefix": "+253",
+    "rate_per_minute": "39.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Dominica",
+    "prefix": "+1",
+    "rate_per_minute": "27.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Dominican Republic",
+    "prefix": "+1",
+    "rate_per_minute": "18.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Ecuador",
+    "prefix": "+593",
+    "rate_per_minute": "26.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Egypt",
+    "prefix": "+20",
+    "rate_per_minute": "20.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "El Salvador",
+    "prefix": "+503",
+    "rate_per_minute": "21.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Equatorial Guinea",
+    "prefix": "+240",
+    "rate_per_minute": "33.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Eritrea",
+    "prefix": "+291",
+    "rate_per_minute": "27.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Estonia",
+    "prefix": "+372",
+    "rate_per_minute": "44.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Ethiopia",
+    "prefix": "+251",
+    "rate_per_minute": "26.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Falkland Islands",
+    "prefix": "+500",
+    "rate_per_minute": "68.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Faroe Islands",
+    "prefix": "+298",
+    "rate_per_minute": "26.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Fiji",
+    "prefix": "+679",
+    "rate_per_minute": "32.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Finland",
+    "prefix": "+358",
+    "rate_per_minute": "18.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "France",
+    "prefix": "+33",
+    "rate_per_minute": "24.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "French Guiana",
+    "prefix": "+594",
+    "rate_per_minute": "33.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "French Polynesia",
+    "prefix": "+689",
+    "rate_per_minute": "48.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "French Reunion",
+    "prefix": "+262",
+    "rate_per_minute": "52.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Gabonese Republic",
+    "prefix": "+241",
+    "rate_per_minute": "38.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Gambia",
+    "prefix": "+220",
+    "rate_per_minute": "45.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Georgia",
+    "prefix": "+995",
+    "rate_per_minute": "28.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Germany",
+    "prefix": "+49",
+    "rate_per_minute": "22.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Ghana",
+    "prefix": "+233",
+    "rate_per_minute": "24.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Gibraltar",
+    "prefix": "+350",
+    "rate_per_minute": "18.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Greece",
+    "prefix": "+30",
+    "rate_per_minute": "16.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Greenland (Denmark)",
+    "prefix": "+299",
+    "rate_per_minute": "57.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Grenada",
+    "prefix": "+1",
+    "rate_per_minute": "28.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Guadeloupe",
+    "prefix": "+590",
+    "rate_per_minute": "36.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Guam",
+    "prefix": "+1671",
+    "rate_per_minute": "6.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Guatemala",
+    "prefix": "+502",
+    "rate_per_minute": "20.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Guinea",
+    "prefix": "+224",
+    "rate_per_minute": "33.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Guinea-Bissau",
+    "prefix": "+245",
+    "rate_per_minute": "78.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Guyana",
+    "prefix": "+592",
+    "rate_per_minute": "30.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Haiti",
+    "prefix": "+509",
+    "rate_per_minute": "33.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Honduras",
+    "prefix": "+504",
+    "rate_per_minute": "26.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Hong Kong, China",
+    "prefix": "+852",
+    "rate_per_minute": "12.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Hungary",
+    "prefix": "+36",
+    "rate_per_minute": "17.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Iceland",
+    "prefix": "+354",
+    "rate_per_minute": "21.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "India",
+    "prefix": "+91",
+    "rate_per_minute": "15.00",
+    "pulse": "60/60"
+  },
+  {
+    "country": "Indonesia",
+    "prefix": "+62",
+    "rate_per_minute": "14.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Iran",
+    "prefix": "+98",
+    "rate_per_minute": "20.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Iraq",
+    "prefix": "+964",
+    "rate_per_minute": "20.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Ireland",
+    "prefix": "+353",
+    "rate_per_minute": "26.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Israel",
+    "prefix": "+972",
+    "rate_per_minute": "20.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Italy",
+    "prefix": "+39",
+    "rate_per_minute": "31.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Jamaica",
+    "prefix": "+1",
+    "rate_per_minute": "30.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Japan",
+    "prefix": "+81",
+    "rate_per_minute": "18.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Jordan",
+    "prefix": "+962",
+    "rate_per_minute": "20.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Kazakhstan",
+    "prefix": "+7",
+    "rate_per_minute": "20.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Kenya",
+    "prefix": "+254",
+    "rate_per_minute": "24.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Kiribati",
+    "prefix": "+686",
+    "rate_per_minute": "80.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Kuwait",
+    "prefix": "+965",
+    "rate_per_minute": "18.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Kyrgyz Republic",
+    "prefix": "+996",
+    "rate_per_minute": "24.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Lao People's Democratic Republic",
+    "prefix": "+856",
+    "rate_per_minute": "12.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Latvia",
+    "prefix": "+371",
+    "rate_per_minute": "31.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Lebanon",
+    "prefix": "+961",
+    "rate_per_minute": "22.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Lesotho",
+    "prefix": "+266",
+    "rate_per_minute": "34.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Liberia",
+    "prefix": "+231",
+    "rate_per_minute": "36.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Libya",
+    "prefix": "+218",
+    "rate_per_minute": "36.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Liechtenstein",
+    "prefix": "+423",
+    "rate_per_minute": "15.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Lithuania",
+    "prefix": "+370",
+    "rate_per_minute": "24.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Luxembourg",
+    "prefix": "+352",
+    "rate_per_minute": "24.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Macao, China",
+    "prefix": "+853",
+    "rate_per_minute": "15.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Macedonia",
+    "prefix": "+389",
+    "rate_per_minute": "36.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Madagascar",
+    "prefix": "+261",
+    "rate_per_minute": "57.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Malawi",
+    "prefix": "+265",
+    "rate_per_minute": "25.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Malaysia",
+    "prefix": "+60",
+    "rate_per_minute": "8.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Maldives",
+    "prefix": "+960",
+    "rate_per_minute": "76.00",
+    "pulse": "60/60"
+  },
+  {
+    "country": "Mali",
+    "prefix": "+223",
+    "rate_per_minute": "42.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Malta",
+    "prefix": "+356",
+    "rate_per_minute": "37.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Mariana Islands",
+    "prefix": "+1670",
+    "rate_per_minute": "46.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Marshall Islands",
+    "prefix": "+692",
+    "rate_per_minute": "33.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Martinique",
+    "prefix": "+596",
+    "rate_per_minute": "32.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Mauritania",
+    "prefix": "+222",
+    "rate_per_minute": "39.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Mauritius",
+    "prefix": "+230",
+    "rate_per_minute": "22.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Myanmar",
+    "prefix": "+95",
+    "rate_per_minute": "40.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Mayotte",
+    "prefix": "+262",
+    "rate_per_minute": "52.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Mexico",
+    "prefix": "+52",
+    "rate_per_minute": "28.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Micronesia",
+    "prefix": "+691",
+    "rate_per_minute": "58.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Moldova",
+    "prefix": "+373",
+    "rate_per_minute": "32.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Monaco",
+    "prefix": "+377",
+    "rate_per_minute": "26.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Mongolia",
+    "prefix": "+976",
+    "rate_per_minute": "14.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Montenegro",
+    "prefix": "+382",
+    "rate_per_minute": "40.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Montserrat",
+    "prefix": "+1",
+    "rate_per_minute": "23.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Morocco",
+    "prefix": "+212",
+    "rate_per_minute": "36.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Mozambique",
+    "prefix": "+258",
+    "rate_per_minute": "34.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Namibia",
+    "prefix": "+264",
+    "rate_per_minute": "20.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Nauru",
+    "prefix": "+674",
+    "rate_per_minute": "118.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Nepal",
+    "prefix": "+977",
+    "rate_per_minute": "27.00",
+    "pulse": "60/60"
+  },
+  {
+    "country": "Netherlands",
+    "prefix": "+31",
+    "rate_per_minute": "26.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Netherlands Antilles",
+    "prefix": "+599",
+    "rate_per_minute": "38.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "New Caledonia",
+    "prefix": "+687",
+    "rate_per_minute": "36.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "New Zealand",
+    "prefix": "+64",
+    "rate_per_minute": "14.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Nicaragua",
+    "prefix": "+505",
+    "rate_per_minute": "30.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Niger",
+    "prefix": "+227",
+    "rate_per_minute": "24.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Nigeria",
+    "prefix": "+234",
+    "rate_per_minute": "18.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Niue",
+    "prefix": "+683",
+    "rate_per_minute": "86.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "North Korea",
+    "prefix": "+850",
+    "rate_per_minute": "80.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Northern Mariana Islands",
+    "prefix": "+1",
+    "rate_per_minute": "7.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Norway",
+    "prefix": "+47",
+    "rate_per_minute": "20.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Oman",
+    "prefix": "+968",
+    "rate_per_minute": "28.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Pakistan",
+    "prefix": "+92",
+    "rate_per_minute": "16.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Palau",
+    "prefix": "+680",
+    "rate_per_minute": "48.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Palestine",
+    "prefix": "+970",
+    "rate_per_minute": "27.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Panama",
+    "prefix": "+507",
+    "rate_per_minute": "16.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Papua New Guinea",
+    "prefix": "+675",
+    "rate_per_minute": "108.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Paraguay",
+    "prefix": "+595",
+    "rate_per_minute": "16.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Peru",
+    "prefix": "+51",
+    "rate_per_minute": "18.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Philippines",
+    "prefix": "+63",
+    "rate_per_minute": "38.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Poland",
+    "prefix": "+48",
+    "rate_per_minute": "24.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Portugal",
+    "prefix": "+351",
+    "rate_per_minute": "28.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Puerto Rico",
+    "prefix": "+1787",
+    "rate_per_minute": "7.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Qatar",
+    "prefix": "+974",
+    "rate_per_minute": "25.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Romania",
+    "prefix": "+40",
+    "rate_per_minute": "14.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Russian Federation",
+    "prefix": "+7",
+    "rate_per_minute": "18.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Rwanda",
+    "prefix": "+250",
+    "rate_per_minute": "36.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Saint Lucia",
+    "prefix": "+1",
+    "rate_per_minute": "26.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Saint Pierre and Miquelon",
+    "prefix": "+508",
+    "rate_per_minute": "41.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Saint Vincent and the Grenadines",
+    "prefix": "+1",
+    "rate_per_minute": "30.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Saint Kitts and Nevis",
+    "prefix": "+1",
+    "rate_per_minute": "38.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Samoa Western",
+    "prefix": "+685",
+    "rate_per_minute": "108.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "San Marino",
+    "prefix": "+378",
+    "rate_per_minute": "22.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Sao Tome and Principe",
+    "prefix": "+239",
+    "rate_per_minute": "103.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Saudi Arabia",
+    "prefix": "+966",
+    "rate_per_minute": "21.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Senegal",
+    "prefix": "+221",
+    "rate_per_minute": "32.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Serbia",
+    "prefix": "+381",
+    "rate_per_minute": "38.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Seychelles",
+    "prefix": "+248",
+    "rate_per_minute": "93.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Sierra Leone",
+    "prefix": "+232",
+    "rate_per_minute": "57.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Singapore",
+    "prefix": "+65",
+    "rate_per_minute": "10.00",
+    "pulse": "60/1"
+  },
+  {
+    "country": "Slovak Republic",
+    "prefix": "+421",
+    "rate_per_minute": "18.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Slovenia",
+    "prefix": "+386",
+    "rate_per_minute": "34.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Solomon Islands",
+    "prefix": "+677",
+    "rate_per_minute": "171.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Somalia",
+    "prefix": "+252",
+    "rate_per_minute": "58.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "South Africa",
+    "prefix": "+27",
+    "rate_per_minute": "22.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "South Korea",
+    "prefix": "+82",
+    "rate_per_minute": "12.00",
+    "pulse": "60/1"
+  },
+  {
+    "country": "Spain",
+    "prefix": "+34",
+    "rate_per_minute": "26.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Sri Lanka",
+    "prefix": "+94",
+    "rate_per_minute": "20.00",
+    "pulse": "60/60"
+  },
+  {
+    "country": "St. Helena / Tristan da Cunha",
+    "prefix": "+290",
+    "rate_per_minute": "45.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Sudan",
+    "prefix": "+249",
+    "rate_per_minute": "20.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Suriname",
+    "prefix": "+597",
+    "rate_per_minute": "39.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Swaziland",
+    "prefix": "+268",
+    "rate_per_minute": "30.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Sweden",
+    "prefix": "+46",
+    "rate_per_minute": "30.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Switzerland",
+    "prefix": "+41",
+    "rate_per_minute": "34.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Syria",
+    "prefix": "+963",
+    "rate_per_minute": "26.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Taiwan",
+    "prefix": "+886",
+    "rate_per_minute": "14.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Tajikistan",
+    "prefix": "+992",
+    "rate_per_minute": "23.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Tanzania",
+    "prefix": "+255",
+    "rate_per_minute": "34.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Thailand",
+    "prefix": "+66",
+    "rate_per_minute": "8.00",
+    "pulse": "60/1"
+  },
+  {
+    "country": "Timor-Leste",
+    "prefix": "+670",
+    "rate_per_minute": "93.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Togolese Republic",
+    "prefix": "+228",
+    "rate_per_minute": "37.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Tokelau",
+    "prefix": "+690",
+    "rate_per_minute": "39.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Tonga",
+    "prefix": "+676",
+    "rate_per_minute": "39.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Trinidad and Tobago",
+    "prefix": "+1",
+    "rate_per_minute": "20.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Tunisia",
+    "prefix": "+216",
+    "rate_per_minute": "52.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Turkmenistan",
+    "prefix": "+993",
+    "rate_per_minute": "22.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Turkey",
+    "prefix": "+90",
+    "rate_per_minute": "26.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Turks and Caicos Islands",
+    "prefix": "+1",
+    "rate_per_minute": "30.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Tuvalu",
+    "prefix": "+688",
+    "rate_per_minute": "104.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "UAE",
+    "prefix": "+971",
+    "rate_per_minute": "22.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Uganda",
+    "prefix": "+256",
+    "rate_per_minute": "21.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Ukraine",
+    "prefix": "+380",
+    "rate_per_minute": "22.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "United Kingdom",
+    "prefix": "+44",
+    "rate_per_minute": "25.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Uruguay",
+    "prefix": "+598",
+    "rate_per_minute": "21.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "USA",
+    "prefix": "+1",
+    "rate_per_minute": "9.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Uzbekistan",
+    "prefix": "+998",
+    "rate_per_minute": "14.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Vanuatu",
+    "prefix": "+678",
+    "rate_per_minute": "50.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Vatican City",
+    "prefix": "+379",
+    "rate_per_minute": "39.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Venezuela",
+    "prefix": "+58",
+    "rate_per_minute": "14.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Viet Nam",
+    "prefix": "+84",
+    "rate_per_minute": "14.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Virgin Islands (UK & US)",
+    "prefix": "+1",
+    "rate_per_minute": "24.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Wallis and Futuna",
+    "prefix": "+681",
+    "rate_per_minute": "145.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Yemen",
+    "prefix": "+967",
+    "rate_per_minute": "22.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Zambia",
+    "prefix": "+260",
+    "rate_per_minute": "22.00",
+    "pulse": "15/15"
+  },
+  {
+    "country": "Zimbabwe",
+    "prefix": "+263",
+    "rate_per_minute": "46.00",
+    "pulse": "15/15"
+  }
+]
