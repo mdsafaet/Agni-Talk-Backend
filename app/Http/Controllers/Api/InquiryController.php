@@ -3,9 +3,13 @@
 namespace App\Http\Controllers\Api;
 
 use App\Http\Controllers\Controller;
+use App\Mail\InquiryConfirmation;
 use App\Models\Inquiry;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Log;
+use Illuminate\Support\Facades\Mail;
+use Throwable;
 
 class InquiryController extends Controller
 {
@@ -19,7 +23,8 @@ class InquiryController extends Controller
             'message' => ['required', 'string', 'min:10', 'max:5000'],
         ]);
 
-        Inquiry::create([
+        // Save the enquiry before attempting email delivery.
+        $inquiry = Inquiry::create([
             'name' => $validated['name'],
             'email' => $validated['email'],
             'phone' => $validated['phone'] ?? null,
@@ -28,8 +33,26 @@ class InquiryController extends Controller
             'status' => 'new',
         ]);
 
+        $reference = 'AGNI-' . $inquiry->id;
+
+        try {
+            Mail::to($inquiry->email)->send(
+                new InquiryConfirmation(
+                    customerName: $inquiry->name,
+                    reference: $reference,
+                )
+            );
+        } catch (Throwable $exception) {
+            Log::error('Inquiry confirmation email failed.', [
+                'inquiry_id' => $inquiry->id,
+                'exception_type' => get_class($exception),
+                'error' => $exception->getMessage(),
+            ]);
+        }
+
         return response()->json([
             'message' => 'Your message has been received. Our team will contact you.',
+            'reference' => $reference,
         ], 201);
     }
 }
