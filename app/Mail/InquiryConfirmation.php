@@ -23,8 +23,8 @@ class InquiryConfirmation extends Mailable
         return new Envelope(
             replyTo: [
                 new Address(
-                    'support@agnitalk.com',
-                    'AgniTalk Support'
+                    'customer.care@agni.com',
+                    'AgniTalk Customer Care'
                 ),
             ],
             subject: 'We have received your enquiry — AgniTalk',

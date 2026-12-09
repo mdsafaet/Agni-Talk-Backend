@@ -16,6 +16,7 @@ use Filament\Schemas\Schema;
 use Filament\Tables\Columns\TextColumn;
 use Filament\Tables\Filters\SelectFilter;
 use Filament\Tables\Table;
+use Illuminate\Database\Eloquent\Builder;
 use UnitEnum;
 
 class InquiryResource extends Resource
@@ -57,6 +58,25 @@ class InquiryResource extends Resource
     {
         return $schema
             ->components([
+                TextInput::make('reference_display')
+                    ->label('Enquiry Reference')
+                    ->formatStateUsing(
+                        fn (?Inquiry $record): string => $record
+                            ? 'AGNI-' . $record->id
+                            : ''
+                    )
+                    ->disabled()
+                    ->dehydrated(false),
+
+                Select::make('status')
+                    ->label('Status')
+                    ->options([
+                        'new' => 'New',
+                        'in_progress' => 'In progress',
+                        'resolved' => 'Resolved',
+                    ])
+                    ->required(),
+
                 TextInput::make('name')
                     ->label('Name')
                     ->disabled()
@@ -71,15 +91,6 @@ class InquiryResource extends Resource
                     ->label('Phone')
                     ->disabled()
                     ->dehydrated(false),
-
-                Select::make('status')
-                    ->label('Status')
-                    ->options([
-                        'new' => 'New',
-                        'in_progress' => 'In progress',
-                        'resolved' => 'Resolved',
-                    ])
-                    ->required(),
 
                 TextInput::make('subject')
                     ->label('Subject')
@@ -101,6 +112,43 @@ class InquiryResource extends Resource
     {
         return $table
             ->columns([
+                TextColumn::make('id')
+                    ->label('Reference')
+                    ->formatStateUsing(
+                        fn ($state): string => 'AGNI-' . $state
+                    )
+                    ->badge()
+                    ->color('primary')
+                    ->searchable(
+                        query: function (
+                            Builder $query,
+                            string $search
+                        ): Builder {
+                            $id = preg_replace(
+                                '/^AGNI-/i',
+                                '',
+                                trim($search)
+                            );
+
+                            if (! ctype_digit($id)) {
+                                return $query->whereRaw('1 = 0');
+                            }
+
+                            return $query->where(
+                                $query->getModel()->qualifyColumn('id'),
+                                $id
+                            );
+                        }
+                    )
+                    ->sortable()
+                    ->copyable()
+                    ->copyableState(
+                        fn (Inquiry $record): string =>
+                            'AGNI-' . $record->id
+                    )
+                    ->copyMessage('Reference copied')
+                    ->copyMessageDuration(1500),
+
                 TextColumn::make('name')
                     ->label('Name')
                     ->searchable()
@@ -144,6 +192,7 @@ class InquiryResource extends Resource
             ])
             ->filters([
                 SelectFilter::make('status')
+                    ->label('Status')
                     ->options([
                         'new' => 'New',
                         'in_progress' => 'In progress',
@@ -155,7 +204,10 @@ class InquiryResource extends Resource
                 EditAction::make()
                     ->label('Open')
                     ->icon('heroicon-o-envelope-open')
-                    ->modalHeading('Inquiry details')
+                    ->modalHeading(
+                        fn (Inquiry $record): string =>
+                            'Enquiry details — AGNI-' . $record->id
+                    )
                     ->modalSubmitActionLabel('Save status')
                     ->successNotification(
                         Notification::make()
@@ -169,7 +221,7 @@ class InquiryResource extends Resource
                     ->requiresConfirmation()
                     ->modalHeading('Delete inquiry')
                     ->modalDescription(
-                        'This will permanently delete the visitor’s message.'
+                        'This will permanently delete the enquiry and its reference.'
                     )
                     ->successNotification(
                         Notification::make()
